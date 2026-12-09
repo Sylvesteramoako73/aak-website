@@ -190,7 +190,7 @@ footer a:hover{text-decoration:underline}
 .side h5{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:12px}
 .side a{display:block;padding:9px 0;color:var(--wine);border-bottom:1px solid var(--line);font-size:16px}
 .side a:hover,.side a.on{font-weight:700}
-.side .btn{width:100%;justify-content:center;margin-top:20px}
+.side .btn{display:flex;width:100%;justify-content:center;margin-top:20px;border-bottom:0}
 .block{padding:0 0 46px;margin-bottom:46px;border-bottom:1px solid var(--line);scroll-margin-top:110px}
 .block:last-child{border-bottom:0;margin-bottom:0}
 .block h2{font-size:32px;margin-bottom:16px}

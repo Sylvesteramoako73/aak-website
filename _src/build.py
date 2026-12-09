@@ -100,7 +100,7 @@ PEOPLE = [
 ]
 
 INSIGHTS = [
-    {"slug": "responding-to-a-gra-tax-audit", "tag": "Tax", "mins": 5, "img": 6694543,
+    {"slug": "responding-to-a-gra-tax-audit", "tag": "Tax", "mins": 5, "img": 3760067,
      "title": "Responding to a GRA tax audit: what businesses should do first",
      "summary": "A tax audit notice does not have to become a costly assessment. Here is how to prepare, respond and protect your position.",
      "body": """
