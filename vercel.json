@@ -1,1 +1,26 @@
-{"cleanUrls":true}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/insights",
+      "permanent": true
+    },
+    {
+      "source": "/events",
+      "destination": "/insights",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/our-services",
+      "permanent": true
+    }
+  ]
+}
